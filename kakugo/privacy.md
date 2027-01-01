@@ -5,7 +5,7 @@ permalink: /kakugo/privacy/
 
 # プライバシーポリシー / Privacy Policy
 
-最終更新日: 2026-05-09
+最終更新日: 2027-01-01
 
 ---
 
@@ -15,13 +15,13 @@ permalink: /kakugo/privacy/
 KAKUGO はユーザーの個人情報を収集しません。
 
 ### 2. データの保存場所
-あなたが入力した目標・期間・金額などのデータはすべて、お使いの端末内（AsyncStorage）にのみ保存されます。当方のサーバーや第三者のサーバーへ送信されることはありません。
+あなたが入力した目標・期間・金額などのデータはすべて、お使いの端末内（AsyncStorage）にのみ保存されます。当方のサーバーへ送信されることはありません。第三者のサービスに渡るのは、あなたが「X で報告する」を押したときだけです（3 をご覧ください）。
 
 ### 3. 第三者サービス
-KAKUGO は以下の外部サービスへのリンクを表示しますが、これらの外部サービスへ KAKUGO 内のデータを送信することはありません：
+KAKUGO は以下の外部サービスへのリンクを表示します：
 
-- 寄付プラットフォーム（READYFOR、Syncable、認定NPO法人カタリバ など）
-- X（旧 Twitter）の投稿画面（Web Intent URL）
+- 寄付プラットフォーム（READYFOR、Syncable、認定NPO法人カタリバ など）：サイトを開くだけで、KAKUGO 内のデータは渡しません。
+- X（旧 Twitter）の投稿画面（Web Intent URL）：達成画面の「X で報告する」を押すと、目標の名前・日数・総額を入れた投稿文が X に渡り、投稿画面が開きます。投稿するかどうかは X の画面で選べ、文章も変えられます。押さなければ、X には何も渡りません。
 
 これらの外部サービスのプライバシーポリシーは、各サービス提供元のサイトをご確認ください。
 
@@ -49,13 +49,13 @@ info@tomatonic.com
 KAKUGO does not collect any personal information.
 
 ### 2. Data Storage
-All data you enter (goals, durations, amounts) is stored exclusively on your device using AsyncStorage. No data is transmitted to our servers or any third-party servers.
+All data you enter (goals, durations, amounts) is stored exclusively on your device using AsyncStorage. No data is transmitted to our servers. Data is passed to a third-party service only when you tap "X で報告する" (Report on X); see Section 3.
 
 ### 3. Third-Party Services
-KAKUGO displays links to external services but does not transmit any in-app data to them:
+KAKUGO displays links to the following external services:
 
-- Donation platforms (READYFOR, Syncable, Katariba)
-- X (formerly Twitter) Web Intent URL
+- Donation platforms (READYFOR, Syncable, Katariba): these links only open the website. No in-app data is passed to them.
+- X (formerly Twitter) Web Intent URL: when you tap "X で報告する" (Report on X) on the achievement screen, a draft post containing your goal's title, number of days, and total amount is passed to X, and the post screen opens. You can edit the text and choose whether to post it on X. If you do not tap it, nothing is passed to X.
 
 Please refer to each service's privacy policy on their respective websites.
 
